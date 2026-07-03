@@ -1,0 +1,21 @@
+=== Directory Structure Created ===
+ProjectWorkspace
+ProjectWorkspace/docs
+ProjectWorkspace/docs/readme.txt
+ProjectWorkspace/src
+ProjectWorkspace/logs
+
+=== Permissions BEFORE chmod ===
+(drwxrwxr-x default permissions before changes — see screenshot 2)
+
+=== Umask Value ===
+0002
+
+=== Permissions AFTER chmod ===
+drwxr-x--- 5 mudit mudit 4096 Jul  3 23:51 ProjectWorkspace
+
+=== Ownership Details ===
+total 12
+drwxr-x--- 2 mudit mudit 4096 Jul  3 23:52 docs
+drwxr-x--- 2 mudit mudit 4096 Jul  3 23:51 logs
+drwxr-x--- 2 mudit mudit 4096 Jul  3 23:51 src

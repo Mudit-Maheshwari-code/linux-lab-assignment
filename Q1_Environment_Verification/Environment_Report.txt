@@ -1,0 +1,38 @@
+=== Username & Groups ===
+mudit
+uid=1000(mudit) gid=1000(mudit) groups=1000(mudit),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),114(lpadmin)
+mudit adm cdrom sudo dip plugdev users lpadmin
+Explanation: whoami confirmed I am logged in as user "mudit". The id and groups commands showed I belong to several groups including sudo, meaning I have administrative privileges on this system.
+
+=== Shell ===
+/bin/bash
+Explanation: This confirmed I am using the bash shell, which determines the command syntax and scripting features available to me.
+
+=== Working Directory ===
+/home/mudit/Desktop/linux-lab/Q1_Environment_Verification
+Explanation: pwd confirmed I was working inside the Q1_Environment_Verification folder when these commands were run.
+
+
+
+=== Files/Directories ===
+total 12
+drwxrwxr-x 2 mudit mudit 4096 Jul  3 23:43 .
+drwxrwxr-x 8 mudit mudit 4096 Jul  3 23:27 ..
+-rw-rw-r-- 1 mudit mudit  337 Jul  3 23:43 Environment_Report.txt
+Explanation: ls -la showed only Environment_Report.txt exists in this folder so far, confirming this is a clean workspace for the lab.
+
+
+
+=== Network Test ===
+PING google.com (2404:6800:4013:811::71) 56 data bytes
+64 bytes from lcdely-in-f113.1e100.net (2404:6800:4013:811::71): icmp_seq=1 ttl=110 time=137 ms
+64 bytes from lcdely-in-f113.1e100.net (2404:6800:4013:811::71): icmp_seq=2 ttl=110 time=343 ms
+64 bytes from lcdely-in-f113.1e100.net (2404:6800:4013:811::71): icmp_seq=3 ttl=110 time=572 ms
+64 bytes from lcdely-in-f113.1e100.net (2404:6800:4013:811::71): icmp_seq=4 ttl=110 time=389 ms
+Explanation: The ping command sent 4 ICMP packets to google.com and received replies back with 0% packet loss, confirming that my machine has stable internet connectivity and can successfully resolve domain names to IP addresses.
+
+
+--- google.com ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3003ms
+rtt min/avg/max/mdev = 136.980/360.392/571.775/154.703 ms
+
